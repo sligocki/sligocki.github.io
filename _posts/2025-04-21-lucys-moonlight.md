@@ -5,6 +5,8 @@ title: >
 tags: busy-beaver collatz cryptid
 ---
 
+> Update: In June 2025, @mxdys found a [new BB(6) champion](https://wiki.bbchallenge.org/wiki/1RB1RA_1RC1RZ_1LD0RF_1RA0LE_0LD1RC_1RA0RE) which runs for over 10↑↑10↑↑10↑↑8 steps. Lucy's Moonlight has a vanishingly tiny chance of beating this runtime and thus has now been downgraded to something like the ~0% champion. I have preserved the wording of this article as it was still the 5% champion at that time.
+
 There is a 5% chance that we have a new BB(6) champion! It's a machine discovered by Racheline which she's named "Lucy's Moonlight". It is a [probviously](https://wiki.bbchallenge.org/wiki/Probvious) halting tetrational [Cryptid](https://wiki.bbchallenge.org/wiki/Cryptids). In other words, it's a machine that we believe will eventually halt (with 100% chance via a probabilistic approximation), yet proving it requires either solving a Collatz-like problem or simulating it for a "tetrational" number of steps. This is very similar to the [Mother of Giants]({% post_url 2022-04-03-mother-of-giants %}) with the exception that if the Mother of Giants TMs (quasi-)halt, then they are known to beat the current BBB(5) champion, whereas if Lucy's Moonlight halts there is only a 5% chance that it beats the current [10↑↑15 BB(6) champion]({% post_url 2022-06-21-bb-6-2-t15 %}), in the other 95% cases it will halt in fewer steps.
 
 
