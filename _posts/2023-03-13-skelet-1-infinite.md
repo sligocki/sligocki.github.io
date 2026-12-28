@@ -208,7 +208,7 @@ As previously, this is only a suffix of the tape. It allows and ignores anything
 
 ## Stats
 
-> Update 13 Jan 2025: Discord user @hipparcos computed the preperiod (cycle start time) as $$~5.42 \times 10^{51}$$ ([Discord](https://discord.com/channels/960643023006490684/1075378436404678707/1328263736686936066)).
+> Update 19 Nov 2026: Reid Messer computed the exact preperiod (cycle start time) as 5418883027667422764169643752383445156657982789759167 ([Discord](https://discord.com/channels/960643023006490684/1242208042460647575/1573111648422600858)).
 
 Here are some stats about the Perpetual Skelet Cycle:
 
